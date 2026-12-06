@@ -8,3 +8,7 @@ Created by 5D Concept Solutions. Follow the illustrated Make walkthrough or run 
 
 - [CSV crawler](link_crawler.py)
 - [Google Sheets crawler](sheets_crawler.py)
+
+## Website data scraping field guide
+
+[Download the PDF](guide/Extract-Website-Data-to-Google-Sheets-Field-Guide.pdf) for illustrated walkthroughs of ScrapeUnblocker, Screaming Frog, Apify, and importing data into Google Sheets.
